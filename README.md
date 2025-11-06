@@ -2,6 +2,10 @@
 
 This repository contains a Model Context Protocol (MCP) server for interacting with Unleash feature flag management system. It allows AI agents to manage feature flags through the Unleash API.
 
+<a href="https://glama.ai/mcp/servers/@ylin6/unleash-ff-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ylin6/unleash-ff-mcp-server/badge" alt="Unleash Feature Flag Server MCP server" />
+</a>
+
 ## What is MCP?
 
 The Model Context Protocol (MCP) is a specification for enabling AI models to interact with external tools and data sources. This server implements the MCP protocol for Unleash, allowing AI assistants to manage feature flags programmatically.
